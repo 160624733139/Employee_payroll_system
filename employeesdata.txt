@@ -1,0 +1,64 @@
+--- Employee Payroll ---
+Full-Time Employee
+Name: Amala
+ID: 29
+Monthly Salary: Rs.30000.0
+
+
+--- Employee Payroll ---
+Full-Time Employee
+Name: Gayathri
+ID: 30
+Monthly Salary: Rs.80000.0
+
+
+--- Employee Payroll ---
+Part-Time Employee
+Name: Charitha
+ID: 1
+Hours Worked: 8
+Hourly Rate: Rs.700.0
+Pay: Rs.5600.0
+
+
+--- Employee Payroll ---
+Part-Time Employee
+Name: Tapana
+ID: 2
+Hours Worked: 9
+Hourly Rate: Rs.1000.0
+Pay: Rs.9000.0
+
+
+--- Employee Payroll ---
+Full-Time Employee
+Name: Amala
+ID: 1
+Monthly Salary: Rs.70000.0
+
+
+--- Employee Payroll ---
+Full-Time Employee
+Name: Hardik
+ID: 3
+Monthly Salary: Rs.89000.0
+
+
+--- Employee Payroll ---
+Part-Time Employee
+Name: Ajay
+ID: 2
+Hours Worked: 9
+Hourly Rate: Rs.890.0
+Pay: Rs.8010.0
+
+
+--- Employee Payroll ---
+Part-Time Employee
+Name: Trisha
+ID: 3
+Hours Worked: 8
+Hourly Rate: Rs.1000.0
+Pay: Rs.8000.0
+
+
